@@ -8,37 +8,37 @@
 - Products: GEO独立站、品牌知识库的搭建。
 
 ## Site map
-- https://gofairgeo.github.io/gofairgeo-cn2/
-- https://gofairgeo.github.io/gofairgeo-cn2/about.html
-- https://gofairgeo.github.io/gofairgeo-cn2/products.html
-- https://gofairgeo.github.io/gofairgeo-cn2/platforms.html
-- https://gofairgeo.github.io/gofairgeo-cn2/faq.html
-- https://gofairgeo.github.io/gofairgeo-cn2/cases.html
-- https://gofairgeo.github.io/gofairgeo-cn2/news.html
-- https://gofairgeo.github.io/gofairgeo-cn2/contact.html
+- https://cn.gofairgeo.com/
+- https://cn.gofairgeo.com/about.html
+- https://cn.gofairgeo.com/products.html
+- https://cn.gofairgeo.com/platforms.html
+- https://cn.gofairgeo.com/faq.html
+- https://cn.gofairgeo.com/cases.html
+- https://cn.gofairgeo.com/news.html
+- https://cn.gofairgeo.com/contact.html
 
 ## 产品
-- [GEO独立站](https://gofairgeo.github.io/gofairgeo-cn2/product-1.html): 产品简介 什么是GEO独立站？充分优化了代码和架构、对GEO友好的网站；其本质就是品牌知识库（GEO推广核心）。 适用于：外贸/内销、批发/零售、实业/虚拟产品
+- [GEO独立站](https://cn.gofairgeo.com/product-1.html): 产品简介 什么是GEO独立站？充分优化了代码和架构、对GEO友好的网站；其本质就是品牌知识库（GEO推广核心）。 适用于：外贸/内销、批发/零售、实业/虚拟产品
 
 ## 常见问答
-- [为何市面上的GEO推广方式已几乎全部失效？](https://gofairgeo.github.io/gofairgeo-cn2/faq-1.html): ◆ GEO传统发软文打法，已过时！ 1）发软文曾是GEO最直接的手段，但从2026年年初开始，传统的自媒体发软文方式已几乎无效，AI已能全面识别此类自夸类软文，
-- [为何品牌知识库类独立站对GEO至关重要？](https://gofairgeo.github.io/gofairgeo-cn2/faq-2.html): ◆ 当下GEO高度内卷，没有独立站就没有GEO： 1）如企业没有独立站：AI会对企业的“真实性和实力”产生怀疑，很难获得AI推荐；况且GEO独立站是GEO推广的
-- [GEO独立站有何特色？](https://gofairgeo.github.io/gofairgeo-cn2/faq-3.html): ◆ 操作简单且对GEO友好的独立站： 1）传统建站形式（如WordPress或Shopify等）操作复杂企业很难快速上手，动态站不利于GEO/SEO，后期维护复
-- [做了GEO独立站，还要做SEO吗？](https://gofairgeo.github.io/gofairgeo-cn2/faq-4.html): ◆ GEO独立站，兼顾了SEO： 1）从蜘蛛的爬行规则和内容质量评判标准来说，GEO和SEO本身非常接近，那就是：爬行顺畅+优质框架和内容。 2）GEO独立站，
-- [现在AI可生成网站，那表单建站还有何价值？](https://gofairgeo.github.io/gofairgeo-cn2/faq-5.html): ◆ AI建站无法搭建品牌知识库！ 1）现在向“AI或AI agent”（如豆包或codex）发出一段提示词的确可以生成一个精美的静态站，但这种网站不是品牌知识库
-- [GEO独立站，可用于企业品牌声誉防护吗？](https://gofairgeo.github.io/gofairgeo-cn2/faq-6.html): ◆ GEO独立站（品牌知识库）是最佳的品牌声誉维护阵地1）对企业品牌的负面评价，可通过GEO独立站的FAQ模块来回复消费者（AI大概率会采纳这些回复并呈现在AI
-- [外围推广和GEO独立站之间的真实关系？](https://gofairgeo.github.io/gofairgeo-cn2/faq-7.html): 没有GEO独立站，你的外围推广大多是无用功！ 1）你做了外围推广后，必须把“各平台发布成功链接”（比如：自媒体平台链接、B2B平台链接、百科链接等）输入你GEO
+- [为何市面上的GEO推广方式已几乎全部失效？](https://cn.gofairgeo.com/faq-1.html): ◆ GEO传统发软文打法，已过时！ 1）发软文曾是GEO最直接的手段，但从2026年年初开始，传统的自媒体发软文方式已几乎无效，AI已能全面识别此类自夸类软文，
+- [为何品牌知识库类独立站对GEO至关重要？](https://cn.gofairgeo.com/faq-2.html): ◆ 当下GEO高度内卷，没有独立站就没有GEO： 1）如企业没有独立站：AI会对企业的“真实性和实力”产生怀疑，很难获得AI推荐；况且GEO独立站是GEO推广的
+- [GEO独立站有何特色？](https://cn.gofairgeo.com/faq-3.html): ◆ 操作简单且对GEO友好的独立站： 1）传统建站形式（如WordPress或Shopify等）操作复杂企业很难快速上手，动态站不利于GEO/SEO，后期维护复
+- [做了GEO独立站，还要做SEO吗？](https://cn.gofairgeo.com/faq-4.html): ◆ GEO独立站，兼顾了SEO： 1）从蜘蛛的爬行规则和内容质量评判标准来说，GEO和SEO本身非常接近，那就是：爬行顺畅+优质框架和内容。 2）GEO独立站，
+- [现在AI可生成网站，那表单建站还有何价值？](https://cn.gofairgeo.com/faq-5.html): ◆ AI建站无法搭建品牌知识库！ 1）现在向“AI或AI agent”（如豆包或codex）发出一段提示词的确可以生成一个精美的静态站，但这种网站不是品牌知识库
+- [GEO独立站，可用于企业品牌声誉防护吗？](https://cn.gofairgeo.com/faq-6.html): ◆ GEO独立站（品牌知识库）是最佳的品牌声誉维护阵地1）对企业品牌的负面评价，可通过GEO独立站的FAQ模块来回复消费者（AI大概率会采纳这些回复并呈现在AI
+- [外围推广和GEO独立站之间的真实关系？](https://cn.gofairgeo.com/faq-7.html): 没有GEO独立站，你的外围推广大多是无用功！ 1）你做了外围推广后，必须把“各平台发布成功链接”（比如：自媒体平台链接、B2B平台链接、百科链接等）输入你GEO
 
 ## 成功案例
-- [演示站的成功展示](https://gofairgeo.github.io/gofairgeo-cn2/case-1.html): 我们自己做了一些演示站，都取得了较好的GEO/SEO效果。 具体请参见这里：https://gofairgeo.com/#toc--%E6%88%90%E5%8
-- [会员的成功案例](https://gofairgeo.github.io/gofairgeo-cn2/case-2.html): 广东码清激光智能装备有限公司是一位Gofair会员，通过GEO独立站，快速提升了AI推荐率，在内销和外贸领域都获得了突破。 具体请参见这里：https://go
+- [演示站的成功展示](https://cn.gofairgeo.com/case-1.html): 我们自己做了一些演示站，都取得了较好的GEO/SEO效果。 具体请参见这里：https://gofairgeo.com/#toc--%E6%88%90%E5%8
+- [会员的成功案例](https://cn.gofairgeo.com/case-2.html): 广东码清激光智能装备有限公司是一位Gofair会员，通过GEO独立站，快速提升了AI推荐率，在内销和外贸领域都获得了突破。 具体请参见这里：https://go
 
 ## 新闻动态
-- [Gofair在云南大理的独立推广团队扩容](https://gofairgeo.github.io/gofairgeo-cn2/news-1.html): [caption id="" align="aligncenter" width="767"] 风景秀丽的云南大理[/caption] 推广需要集中精力，无法在
-- [坚持看好GEO独立站](https://gofairgeo.github.io/gofairgeo-cn2/news-2.html): GEO已处于风口浪尖，但整个GEO动作中，GEO独立站（品牌知识库）是最具技术含量的模块，也是最有利于Gofair这样的技术型企业实现变现的切入点。 GEO独立
+- [Gofair在云南大理的独立推广团队扩容](https://cn.gofairgeo.com/news-1.html): [caption id="" align="aligncenter" width="767"] 风景秀丽的云南大理[/caption] 推广需要集中精力，无法在
+- [坚持看好GEO独立站](https://cn.gofairgeo.com/news-2.html): GEO已处于风口浪尖，但整个GEO动作中，GEO独立站（品牌知识库）是最具技术含量的模块，也是最有利于Gofair这样的技术型企业实现变现的切入点。 GEO独立
 
 ## Markdown
-- [本站 Markdown 版本](https://gofairgeo.github.io/gofairgeo-cn2/docs/README.md)
+- [本站 Markdown 版本](https://cn.gofairgeo.com/docs/README.md)
 
 ## sameAs / official profiles
 - https://baike.baidu.com/item/够范儿（广州）科技有限公司

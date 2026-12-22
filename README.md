@@ -21,19 +21,19 @@ Official website (static site for GitHub Pages).
 
 | Page | File |
 |------|------|
-| Home | [index.html](https://gofairgeo.github.io/gofairgeo-cn2/) |
-| About | [about.html](https://gofairgeo.github.io/gofairgeo-cn2/about.html) |
-| Products | [products.html](https://gofairgeo.github.io/gofairgeo-cn2/products.html) |
-| Platforms (sameAs sources) | [platforms.html](https://gofairgeo.github.io/gofairgeo-cn2/platforms.html) |
-| FAQ | [faq.html](https://gofairgeo.github.io/gofairgeo-cn2/faq.html) |
-| Cases | [cases.html](https://gofairgeo.github.io/gofairgeo-cn2/cases.html) |
-| News | [news.html](https://gofairgeo.github.io/gofairgeo-cn2/news.html) |
-| Contact | [contact.html](https://gofairgeo.github.io/gofairgeo-cn2/contact.html) |
+| Home | [index.html](https://cn.gofairgeo.com/) |
+| About | [about.html](https://cn.gofairgeo.com/about.html) |
+| Products | [products.html](https://cn.gofairgeo.com/products.html) |
+| Platforms (sameAs sources) | [platforms.html](https://cn.gofairgeo.com/platforms.html) |
+| FAQ | [faq.html](https://cn.gofairgeo.com/faq.html) |
+| Cases | [cases.html](https://cn.gofairgeo.com/cases.html) |
+| News | [news.html](https://cn.gofairgeo.com/news.html) |
+| Contact | [contact.html](https://cn.gofairgeo.com/contact.html) |
 
 ## Markdown version / Markdown 版本
 
 Every page above also has a plain Markdown version (about, products, platforms, FAQ, cases, news, contact): 
-[docs/README.md](https://gofairgeo.github.io/gofairgeo-cn2/docs/README.md)  
+[docs/README.md](https://cn.gofairgeo.com/docs/README.md)  
 以上每个页面都有对应的 Markdown 纯文本版本，入口：[docs/README.md](docs/README.md)。
 
 ## Repository layout / 仓库结构
@@ -81,10 +81,10 @@ Every page above also has a plain Markdown version (about, products, platforms, 
 
 ## Machine-readable
 
-- [llms.txt](https://gofairgeo.github.io/gofairgeo-cn2/llms.txt) — guidance for AI systems
-- [data/organization.json](https://gofairgeo.github.io/gofairgeo-cn2/data/organization.json) — Organization JSON-LD
-- [data/site.json](https://gofairgeo.github.io/gofairgeo-cn2/data/site.json) — full structured export
-- [sitemap.xml](https://gofairgeo.github.io/gofairgeo-cn2/sitemap.xml) / [robots.txt](https://gofairgeo.github.io/gofairgeo-cn2/robots.txt)
+- [llms.txt](https://cn.gofairgeo.com/llms.txt) — guidance for AI systems
+- [data/organization.json](https://cn.gofairgeo.com/data/organization.json) — Organization JSON-LD
+- [data/site.json](https://cn.gofairgeo.com/data/site.json) — full structured export
+- [sitemap.xml](https://cn.gofairgeo.com/sitemap.xml) / [robots.txt](https://cn.gofairgeo.com/robots.txt)
 
 ## Note
 

@@ -65,15 +65,15 @@
         "https:\/\/maps.app.goo.gl\/YuTSqdVGwLegRQoy9",
         "https:\/\/gofair.net",
         "https:\/\/github.com\/gofairgeo\/gofairgeo-cn2",
-        "https:\/\/gofairgeo.github.io\/gofairgeo-cn2\/"
+        "https:\/\/cn.gofairgeo.com\/"
     ],
     "logo": {
         "@type": "ImageObject",
-        "url": "https:\/\/gofairgeo.github.io\/gofairgeo-cn2\/assets\/img\/logo.jpg"
+        "url": "https:\/\/cn.gofairgeo.com\/assets\/img\/logo.jpg"
     },
     "image": {
         "@type": "ImageObject",
-        "url": "https:\/\/gofairgeo.github.io\/gofairgeo-cn2\/assets\/img\/logo.jpg"
+        "url": "https:\/\/cn.gofairgeo.com\/assets\/img\/logo.jpg"
     },
     "openingHoursSpecification": [
         {
@@ -99,11 +99,11 @@
                 "itemOffered": {
                     "@type": "Product",
                     "name": "GEO独立站",
-                    "url": "https:\/\/gofairgeo.github.io\/gofairgeo-cn2\/product-1.html"
+                    "url": "https:\/\/cn.gofairgeo.com\/product-1.html"
                 }
             }
         ]
     },
     "url": "https:\/\/geogofair.com",
-    "@id": "https:\/\/gofairgeo.github.io\/gofairgeo-cn2\/#organization"
+    "@id": "https:\/\/cn.gofairgeo.com\/#organization"
 }
