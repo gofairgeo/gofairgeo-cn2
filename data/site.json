@@ -1,6 +1,5 @@
 {
     "version": "zh",
-    "form": 2,
     "about": [
         {
             "key": "company_name",
@@ -365,24 +364,6 @@
             "image_captions": []
         }
     ],
-    "contact_seen": [
-        "website",
-        "contact_person",
-        "address",
-        "telephone",
-        "mobile",
-        "wechat",
-        "email",
-        "custom_c4b45bc8",
-        "custom_d02e9826",
-        "custom_8a18e6e4",
-        "corp_name",
-        "openinghours",
-        "hasmap",
-        "pricerange",
-        "image",
-        "whatsapp"
-    ],
     "platforms": [
         {
             "key": "custom_c1797339508993_3221",
@@ -721,16 +702,12 @@
             ]
         }
     },
-    "advanced": {
-        "custom_domain": "cn.gofairgeo.com",
-        "cross_lang_link": 1
-    },
     "show_flag": 1,
-    "updated_at": "2026-12-22 23:45:45",
+    "updated_at": "2026-12-26 19:11:39",
     "_cross_lang": {
         "enabled": true,
         "show_flag": 1,
-        "alt_url": "https:\/\/gofairgeo.github.io\/gofairgeo-en2\/",
+        "alt_url": "https:\/\/en.gofairgeo.com\/",
         "alt_lang": "en",
         "current_lang": "zh"
     },
